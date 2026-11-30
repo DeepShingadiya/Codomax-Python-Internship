@@ -1,0 +1,7 @@
+flowchart TD
+  A[User browser] --> B[Flask routes]
+  B --> C[Validation and application logic]
+  C --> D[SQLAlchemy ORM]
+  D --> E[(SQLite database)]
+  B --> F[Jinja HTML template]
+  F --> A
