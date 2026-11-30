@@ -1,0 +1,17 @@
+Just wrapped up Module 06, the Python Capstone Project, at Codomax Digital Solutions.
+
+I built SpendLedger, a command-line expense tracker in Python:
+- Add, list and delete expenses, with monthly summaries by category
+- Monthly budgets that flag when you go over
+- SQLite storage, with amounts kept as integer paise so totals stay exact
+- Custom exceptions and a rotating log file, so errors are handled and traceable
+- Unit tests that run against an in-memory database
+
+The biggest lesson was keeping the layers separate: the CLI never touches SQL and the database layer never prints. That made testing and fixing bugs much easier.
+
+Code: https://github.com/YOUR-USERNAME/spendledger
+Live demo: https://YOUR-SITE.netlify.app
+
+Thank you @Codomax Digital Solutions for the opportunity.
+
+#Python #SQLite #CapstoneProject #MCA #LJUniversity #Codomax #LearningInPublic

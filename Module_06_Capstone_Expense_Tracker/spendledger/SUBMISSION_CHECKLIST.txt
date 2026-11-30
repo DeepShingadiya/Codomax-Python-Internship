@@ -1,0 +1,19 @@
+MODULE 06 - STEP BY STEP
+
+1. GitHub: create a public repo named "spendledger", upload every file in this folder.
+   Replace YOUR-USERNAME in README.md and site/index.html (search for it).
+2. Netlify: drag the "site" folder to app.netlify.com/drop. Copy the live URL.
+   Put that URL in README.md, site/index.html is already self-contained.
+3. Demo video (1-2 min, screen record): run these in order
+     python main.py add 250 food -n lunch
+     python main.py add 1200 travel
+     python main.py budget set food 200
+     python main.py list
+     python main.py summary
+     python main.py budget check
+     python main.py add abc food        (shows error handling)
+     python -m unittest discover -s tests -t .   (shows tests passing)
+   Then open the live website and add an expense. Upload to YouTube (unlisted) or Drive and paste the link in README.md.
+4. LinkedIn: paste LINKEDIN_POST.txt, fill in your two links, and tag "Codomax Digital Solutions" (type @Codomax and pick the page from the dropdown so it becomes a real tag). Copy the post link.
+5. Submit the three links in the portal: GitHub repo, LinkedIn post, Live website.
+6. After approval: Certificate tab > claim certificate, then download the LOR.
