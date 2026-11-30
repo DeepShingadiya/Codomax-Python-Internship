@@ -1,0 +1,24 @@
+classDiagram
+    class Account {
+      <<abstract>>
+      -account_number
+      -holder_name
+      -balance
+      -transactions
+      +deposit(amount)
+      +withdraw(amount)
+      +history()
+    }
+    class SavingsAccount {
+      +withdraw(amount)
+    }
+    class BankingSystem {
+      +create_account(name, initial)
+      +get_account(number)
+      +deposit(number, amount)
+      +withdraw(number, amount)
+      +save()
+      +load()
+    }
+    Account <|-- SavingsAccount
+    BankingSystem --> Account
