@@ -1,0 +1,31 @@
+date,product,quantity,unit_price,region
+2026-01-03,Watch,2,12000,Ahmedabad
+2026-01-06,Ring,4,3500,Surat
+2026-01-11,Gift Box,3,900,Ahmedabad
+2026-02-02,Watch,1,15000,Rajkot
+2026-02-08,Ring,5,3200,Surat
+2026-02-17,Gift Box,7,850,Vadodara
+2026-03-04,Watch,3,11000,Ahmedabad
+2026-03-14,Ring,2,4200,Rajkot
+2026-03-19,Gift Box,4,950,Surat
+2026-04-01,Watch,1,18000,Vadodara
+2026-04-13,Ring,6,3000,Ahmedabad
+2026-04-20,Gift Box,5,1000,Rajkot
+2026-05-02,Watch,2,13500,Surat
+2026-05-08,Ring,3,3800,Vadodara
+2026-05-23,Gift Box,8,750,Ahmedabad
+2026-06-05,Watch,2,14000,Rajkot
+2026-06-12,Ring,4,3400,Surat
+2026-06-25,Gift Box,6,900,Vadodara
+2026-07-01,Watch,1,16500,Ahmedabad
+2026-07-15,Ring,3,4100,Rajkot
+2026-07-21,Gift Box,2,1100,Surat
+2026-08-04,Watch,3,12500,Vadodara
+2026-08-16,Ring,5,3600,Ahmedabad
+2026-08-28,Gift Box,4,950,Rajkot
+2026-09-03,Watch,1,19000,Surat
+2026-09-17,Ring,2,4500,Vadodara
+2026-09-26,Gift Box,9,800,Ahmedabad
+2026-10-02,Watch,2,14500,Rajkot
+2026-10-14,Ring,6,3300,Surat
+2026-10-29,Gift Box,3,1200,Vadodara
